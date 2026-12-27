@@ -1,7 +1,7 @@
 ---
  name: 报告问题
  about: 哪里不对劲，用这个模版告诉我们
- title:【问题】
+ title: 【问题】
  labels: bug
 ---
 
